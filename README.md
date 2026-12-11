@@ -1,8 +1,8 @@
 # It Works on My Machine: One Line Excuse
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-111111)](https://make.fun/c/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
-[![GitHub](https://img.shields.io/badge/GitHub-indra260-181717?logo=github)](https://github.com/indra260/works-on-my-machine-excuse-1211)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![make.fun](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016.svg)](https://make.fun/c/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
+[![rank](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/indra260/works-on-my-machine-excuse-1211/rank.svg)](https://make.fun/c/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
+[![reward](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/indra260/works-on-my-machine-excuse-1211/reward.svg)](https://make.fun/c/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
 
 One line, one confession: my machine runs the code I meant to deploy,
 while production — since 17:58 on Friday — runs the code I actually
